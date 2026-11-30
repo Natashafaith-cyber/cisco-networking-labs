@@ -18,3 +18,13 @@ end
 write memory
 
 ! 3. Enable LLDP Globally & Enable Tx/Rx on Inter-Device Links
+enable
+configure terminal
+ lldp run
+
+ interface GigabitEthernet0/1
+  lldp transmit
+  lldp receive
+ exit
+end
+write memory
