@@ -14,3 +14,8 @@ enabling LLDP globally and per interface (`Tx`/`Rx`), and observing protocol/pac
 ## 2. Network Topology & Addressing Overview
 
 The topology consists of three routers (`R1`, `R2`, `R3`), three switches (`SW1`, `SW2`, `SW3`), and three PCs (`PC1`, `PC2`, `PC3`):
+
+* **Router-to-Router Links (`/30` subnets):** `10.0.12.0/30` (`R1`–`R2`), `10.0.13.0/30` (`R1`–`R3`), and `10.0.23.0/30` (`R2`–`R3`).
+* **LAN 1 (`192.168.1.0/24`):** Connects `R1` (`GigabitEthernet0/0`, `.254`) through `SW1` to `PC1` (`FastEthernet0`, `.1`).
+* **LAN 2 (`192.168.2.0/24`):** Connects `R2` (`GigabitEthernet1/0`, `.254`) through `SW2` to `PC2` (`FastEthernet0`, `.1`).
+* **LAN 3 (`192.168.3.0/24`):** Connects `R3` (`GigabitEthernet2/0`, `.254`) through `SW3` to `PC3` (`FastEthernet0`, `.1`).
