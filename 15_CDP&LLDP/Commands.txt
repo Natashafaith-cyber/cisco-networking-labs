@@ -16,3 +16,5 @@ configure terminal
  no cdp run
 end
 write memory
+
+! 3. Enable LLDP Globally & Enable Tx/Rx on Inter-Device Links
