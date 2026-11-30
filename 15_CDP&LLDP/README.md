@@ -3,3 +3,10 @@
 This lab covers Layer 2 neighbor discovery protocols **CDP (Cisco Discovery Protocol)** and **LLDP (Link Layer Discovery Protocol)** 
 including mapping device interfaces and IP addresses across a multi-router/multi-switch topology, disabling CDP on host-facing ports and globally, 
 enabling LLDP globally and per interface (`Tx`/`Rx`), and observing protocol/packet activity in Packet Tracer Simulation mode.
+
+### Lab Tasks Completed:
+1. Used CDP and show commands to discover and label interface IDs and IP addresses across `R1`, `R2`, `R3`, `SW1`, `SW2`, and `SW3`.
+2. Disabled CDP on switch interfaces connected to end hosts (`PC1`, `PC2`, `PC3`) using `no cdp enable`.
+3. Disabled CDP globally (`no cdp run`) across network devices.
+4. Enabled LLDP globally (`lldp run`) and enabled `Tx` and `Rx` (`lldp transmit` / `lldp receive`) on inter-device links.
+5. Verified connectivity and frame/packet forwarding in Simulation mode across the switches and end hosts (`PC1`, `PC2`, `PC3`).
