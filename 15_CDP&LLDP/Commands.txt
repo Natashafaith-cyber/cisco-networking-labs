@@ -28,3 +28,5 @@ configure terminal
  exit
 end
 write memory
+
+! 4. Reachability Verification (From PC1, PC2, PC3)
