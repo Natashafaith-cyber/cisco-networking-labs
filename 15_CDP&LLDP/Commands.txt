@@ -8,3 +8,11 @@ show lldp neighbors detail
 show lldp interface
 
 ! 2. Disable CDP on Host-Facing Switch Ports & Globally
+enable
+configure terminal
+ interface FastEthernet0/1
+  no cdp enable
+ exit
+ no cdp run
+end
+write memory
