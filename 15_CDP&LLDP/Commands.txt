@@ -1,1 +1,8 @@
 ! 1. Neighbor Discovery & Verification Commands
+show cdp neighbors
+show cdp neighbors detail
+show cdp interface
+show ip interface brief
+show lldp neighbors
+show lldp neighbors detail
+show lldp interface
