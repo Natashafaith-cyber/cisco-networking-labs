@@ -19,3 +19,11 @@ The topology consists of three routers (`R1`, `R2`, `R3`), three switches (`SW1`
 * **LAN 1 (`192.168.1.0/24`):** Connects `R1` (`GigabitEthernet0/0`, `.254`) through `SW1` to `PC1` (`FastEthernet0`, `.1`).
 * **LAN 2 (`192.168.2.0/24`):** Connects `R2` (`GigabitEthernet1/0`, `.254`) through `SW2` to `PC2` (`FastEthernet0`, `.1`).
 * **LAN 3 (`192.168.3.0/24`):** Connects `R3` (`GigabitEthernet2/0`, `.254`) through `SW3` to `PC3` (`FastEthernet0`, `.1`).
+
+  ## 3. Key Concepts & Takeaways
+* **CDP vs. LLDP:** CDP is Cisco-proprietary and active by default on Cisco IOS devices,
+  whereas LLDP is the vendor-neutral IEEE 802.1AB standard requiring global and/or interface-level activation.
+* **Port Hardening:** Turning off CDP on access ports facing PCs (`no cdp enable`) and globally (`no cdp run`)
+  reduces unnecessary neighbor advertisement exposure on edge links.
+* **Explicit LLDP `Tx`/`Rx`:** Enabling `lldp run` globally must be paired with `lldp transmit` and `lldp receive`
+   on inter-device interfaces so neighbors can both advertise and learn link/device information.
