@@ -10,3 +10,7 @@ enabling LLDP globally and per interface (`Tx`/`Rx`), and observing protocol/pac
 3. Disabled CDP globally (`no cdp run`) across network devices.
 4. Enabled LLDP globally (`lldp run`) and enabled `Tx` and `Rx` (`lldp transmit` / `lldp receive`) on inter-device links.
 5. Verified connectivity and frame/packet forwarding in Simulation mode across the switches and end hosts (`PC1`, `PC2`, `PC3`).
+
+## 2. Network Topology & Addressing Overview
+
+The topology consists of three routers (`R1`, `R2`, `R3`), three switches (`SW1`, `SW2`, `SW3`), and three PCs (`PC1`, `PC2`, `PC3`):
