@@ -30,3 +30,6 @@ end
 write memory
 
 ! 4. Reachability Verification (From PC1, PC2, PC3)
+ping 192.168.1.1
+ping 192.168.2.1
+ping 192.168.3.1
