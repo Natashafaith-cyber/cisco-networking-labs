@@ -11,3 +11,9 @@ end
 write memory
 
 ! 2. R1 NTP Server Sync & Stratum 8 Master Configuration
+enable
+configure terminal
+ ntp server 1.1.1.1
+ ntp master 8
+end
+write memory
