@@ -19,7 +19,7 @@ show ip route
 
 ! 3. Host DNS Configuration & Simulation Test (PC1, PC2, PC3)
 ! On PC1, PC2, and PC3 (Desktop -> IP Configuration):
-!   Set DNS Server to: 1.1.1.1
+!  Set DNS Server to: 1.1.1.1
 
 ! In Packet Tracer Simulation Mode:
 !   From PC1 Command Prompt, run:
