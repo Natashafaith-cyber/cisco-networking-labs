@@ -17,3 +17,8 @@ acting as an NTP master with a specified stratum, enabling NTP authentication, a
 * **External Time Source (`1.1.1.1` / `SRV1`):** Reached via the Internet link (`203.0.113.0/30`) using `R1`'s default route.
 * **Internal OSPF Core (`R1`, `R2`, `R3`):** Connected over `/30` point-to-point subnets (`192.168.12.0/30`, `192.168.13.0/30`, and `192.168.23.0/30`) with OSPF Area 0 preconfigured.
 * **Hierarchy & Stratum:** An NTP server synced to a reference clock/upstream source operates one stratum level deeper than its upstream source; configuring `ntp master 8` on `R1` sets its advertised stratum to `8` for downstream clients (`R2` and `R3` synchronize at stratum `9` when synced to `R1`).
+
+## 3. Key Concepts & Takeaways
+* **Software Clock vs. Hardware Calendar:** `clock set` updates the IOS software clock in privileged EXEC mode, while `ntp update-calendar` synchronizes the hardware clock at regular intervals.
+* **NTP Authentication:** Uses symmetric keys (`ntp authentication-key`), marks trusted keys (`ntp trusted-key`), and enforces authentication (`ntp authenticate`) so clients only accept time updates from authenticated peers/servers.
+* **Packet Tracer Limitations:** Commands such as `ntp source` and viewing the hardware calendar (`show calendar`) are unsupported or limited in Packet Tracer, so `R1`'s physical interface IPs are targeted directly.
