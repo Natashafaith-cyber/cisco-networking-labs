@@ -17,3 +17,12 @@ configure terminal
  ntp master 8
 end
 write memory
+
+! 3. NTP Authentication on R1, R2, and R3
+! Configure matching key & authentication on R1, R2, and R3:
+enable
+configure terminal
+ ntp authenticate
+ ntp authentication-key 10 md5 SecretNTPKey
+ ntp trusted-key 10
+end
