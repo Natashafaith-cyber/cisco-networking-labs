@@ -33,3 +33,8 @@ configure terminal
  ntp server <R1-Physical-IP> key 10
 end
 write memory
+
+! 4. Verification Commands
+show clock
+show ntp status
+show ntp associations
