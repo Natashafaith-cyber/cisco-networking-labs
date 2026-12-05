@@ -10,3 +10,8 @@ configure terminal
  ip host PC3 192.168.0.3
 end
 write memory
+
+! 2. Name Resolution & Routing Verification on R1
+ping PC1
+show hosts
+show ip route
