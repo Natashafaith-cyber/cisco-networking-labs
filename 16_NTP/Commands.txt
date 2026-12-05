@@ -9,3 +9,5 @@ configure terminal
  ntp update-calendar
 end
 write memory
+
+! 2. R1 NTP Server Sync & Stratum 8 Master Configuration
