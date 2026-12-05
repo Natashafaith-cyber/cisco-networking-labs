@@ -3,3 +3,11 @@
 This lab covers time synchronization across network devices using **NTP (Network Time Protocol)**,
 including setting the software clock, configuring time zones, synchronizing to an external NTP server,
 acting as an NTP master with a specified stratum, enabling NTP authentication, and updating hardware calendars.
+
+
+### Lab Tasks Completed:
+1. Configured the software clock on `R1`, `R2`, and `R3` to `12:00:00 Dec 30 2020` (UTC).
+2. Configured the local time zone (`EAT`, UTC+3) on `R1`, `R2`, and `R3`.
+3. Configured `R1` to synchronize to external NTP server `1.1.1.1` over the Internet (with default routing and OSPF preconfigured).
+4. Configured `R1` as a **stratum 8** NTP master and synchronized `R2` and `R3` to `R1` using NTP authentication and `R1`'s physical interface IP addresses.
+5. Enabled `ntp update-calendar` on `R1`, `R2`, and `R3` so NTP updates the hardware calendar periodically.
