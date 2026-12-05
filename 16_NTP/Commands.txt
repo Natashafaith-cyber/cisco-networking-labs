@@ -26,3 +26,10 @@ configure terminal
  ntp authentication-key 10 md5 SecretNTPKey
  ntp trusted-key 10
 end
+
+
+! On R2 & R3: Point NTP server to R1's physical interface IP using key 10
+configure terminal
+ ntp server <R1-Physical-IP> key 10
+end
+write memory
