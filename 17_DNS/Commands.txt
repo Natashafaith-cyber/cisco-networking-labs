@@ -1,0 +1,12 @@
+! 1. Default Route, DNS Name Server & Static Host Entries on R1
+enable
+configure terminal
+ ip route 0.0.0.0 0.0.0.0 203.0.113.2
+ ip domain-lookup
+ ip name-server 1.1.1.1
+
+ ip host PC1 192.168.0.1
+ ip host PC2 192.168.0.2
+ ip host PC3 192.168.0.3
+end
+write memory
