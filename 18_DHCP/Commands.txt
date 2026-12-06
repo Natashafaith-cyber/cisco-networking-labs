@@ -11,3 +11,16 @@ configure terminal
   dns-server 8.8.8.8
   domain-name jeremysitlab.com
  exit
+
+ip dhcp pool POOL2
+  network 192.168.2.0 255.255.255.0
+  default-router 192.168.2.1
+  dns-server 8.8.8.8
+  domain-name jeremysitlab.com
+ exit
+
+ ip dhcp pool POOL3
+  network 203.0.113.0 255.255.255.252
+ exit
+end
+write memory
