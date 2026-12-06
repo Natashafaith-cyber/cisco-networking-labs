@@ -39,3 +39,16 @@ configure terminal
  exit
 end
 write memory
+
+! 3. Verification Commands on Routers & PCs
+! On R2:
+show ip dhcp binding
+show ip dhcp pool
+
+! On R1:
+show ip interface brief
+
+! On PC1 & PC2 Command Prompt:
+ipconfig /release
+ipconfig /renew
+ipconfig /all
