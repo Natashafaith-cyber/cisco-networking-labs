@@ -14,3 +14,8 @@ DHCP client interfaces, and **DHCP relay agent (`ip helper-address`)** forwardin
 * **DHCP Server (`R2`):** Hosts the DHCP pools for `192.168.1.0/24` (`POOL1`), `192.168.2.0/24` (`POOL2`), and `203.0.113.0/30` (`POOL3`), serving `PC2` directly on `192.168.2.0/24` and `R1` (`G0/0`) on `203.0.113.0/30`.
 * **DHCP Relay & Client (`R1`):** Acts as a DHCP client on `GigabitEthernet0/0` (`203.0.113.0/30`) and relays DHCP broadcast traffic from `PC1` (`192.168.1.0/24`, entering on `GigabitEthernet0/1`) as unicast packets toward `R2`.
 * **End Hosts (`PC1` & `PC2`):** Obtain IPv4 addresses, subnet masks, default gateways, DNS (`8.8.8.8`), and domain suffix (`jeremysitlab.com`) dynamically via DHCP.
+
+## 3. Key Concepts & Takeaways
+* **Excluded Addresses (`ip dhcp excluded-address`):** Reserves static/infrastructure addresses (such as router gateways `.1` through `.10` on the LANs and `.1` on `203.0.113.0/30`) so they are not dynamically leased to clients.
+* **DHCP Relay Agent (`ip helper-address`):** Because routers do not forward Layer 2 broadcast DHCP discovery packets across broadcast domains, `ip helper-address <DHCP-server-IP>` converts client broadcasts into unicast packets directed to the DHCP server (and forwards standard helper services such as DHCP/BOOTP).
+* **Router as DHCP Client (`ip address dhcp`):** Allows a router interface to dynamically acquire its IP address and subnet mask from an upstream DHCP server.
