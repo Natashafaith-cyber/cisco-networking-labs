@@ -24,3 +24,18 @@ ip dhcp pool POOL2
  exit
 end
 write memory
+
+! 2. R1 DHCP Client & DHCP Relay Agent Configuration
+enable
+configure terminal
+ interface GigabitEthernet0/0
+  ip address dhcp
+  no shutdown
+ exit
+
+ interface GigabitEthernet0/1
+  ip helper-address 203.0.113.2
+  no shutdown
+ exit
+end
+write memory
