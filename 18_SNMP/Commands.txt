@@ -31,3 +31,15 @@ On PC1:
    - Extra system info:  sysDescr      (1.3.6.1.2.1.1.1.0)
                          sysContact    (1.3.6.1.2.1.1.4.0)
                          sysLocation   (1.3.6.1.2.1.1.6.0)
+
+--- STEP 3: Change R1's Hostname Using SNMP Set from PC1 ---
+On PC1 (MIB Browser):
+1. Target Address: 192.168.1.254
+2. Write Community: Cisco2
+3. Select OID: sysName.0 (1.3.6.1.2.1.1.5.0)
+4. Operation: Set
+5. Value: R1-SNMP (or desired new hostname) -> Execute
+
+! Verification on R1 and PC1
+R1# show running-config | include hostname
+! (Or observe the updated CLI prompt on R1, and re-run SNMP Get on sysName.0 from PC1)
