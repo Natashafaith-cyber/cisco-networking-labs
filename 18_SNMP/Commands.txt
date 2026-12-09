@@ -1,2 +1,13 @@
 SNMP LAB - COMMANDS & PROCEDURE LOG
 Topology: R1 (192.168.1.254/24) --- SW1 --- PC1 (192.168.1.1/24)
+
+--- STEP 1: Configure SNMP Communities on R1 ---
+R1> enable
+R1# configure terminal
+R1(config)# interface GigabitEthernet0/0
+R1(config-if)# ip address 192.168.1.254 255.255.255.0
+R1(config-if)# no shutdown
+R1(config-if)# exit
+R1(config)# snmp-server community Cisco1 ro
+R1(config)# snmp-server community Cisco2 rw
+R1(config)# end
