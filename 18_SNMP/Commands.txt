@@ -11,3 +11,8 @@ R1(config-if)# exit
 R1(config)# snmp-server community Cisco1 ro
 R1(config)# snmp-server community Cisco2 rw
 R1(config)# end
+
+! Verification commands on R1
+R1# show snmp community
+R1# show running-config | include snmp-server
+R1# show ip interface brief
