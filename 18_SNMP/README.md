@@ -30,3 +30,9 @@ and modify a device parameter (`sysName`) remotely using an SNMP `Set` operation
 | `ifNumber` | `1.3.6.1.2.1.2.1.0` | Number of network interfaces |
 | `ifDescr` | `1.3.6.1.2.1.2.2.1.2` | Interface descriptions/names |
 | `ifOperStatus` | `1.3.6.1.2.1.2.2.1.8` | Operational state of each interface |
+
+
+## Verification & Security Notes
+- Verify reachability between `PC1` (`192.168.1.1`) and `R1` (`192.168.1.254`) before running SNMP queries.
+- Community strings in SNMPv1/v2c (`Cisco1`, `Cisco2`) are transmitted in cleartext; in production networks,
+   prefer **SNMPv3** with authentication and encryption (`authPriv`) and restrict access with ACLs.
