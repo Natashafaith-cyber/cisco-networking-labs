@@ -16,3 +16,18 @@ R1(config)# end
 R1# show snmp community
 R1# show running-config | include snmp-server
 R1# show ip interface brief
+
+--- STEP 2: Query R1 from PC1 (MIB Browser - SNMP Get / Walk) ---
+On PC1:
+1. Open Desktop -> MIB Browser
+2. Target Address: 192.168.1.254
+3. Read Community: Cisco1
+4. Run Get / GetNext / Walk on:
+   - System uptime:      sysUpTime     (1.3.6.1.2.1.1.3.0)
+   - Current hostname:   sysName       (1.3.6.1.2.1.1.5.0)
+   - Interface count:    ifNumber      (1.3.6.1.2.1.2.1.0)
+   - Interface details:  ifDescr       (1.3.6.1.2.1.2.2.1.2)
+   - Interface status:   ifOperStatus  (1.3.6.1.2.1.2.2.1.8)
+   - Extra system info:  sysDescr      (1.3.6.1.2.1.1.1.0)
+                         sysContact    (1.3.6.1.2.1.1.4.0)
+                         sysLocation   (1.3.6.1.2.1.1.6.0)
