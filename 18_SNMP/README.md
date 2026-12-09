@@ -8,3 +8,13 @@ and modify a device parameter (`sysName`) remotely using an SNMP `Set` operation
 - **R1 (Router):** `GigabitEthernet0/0` — `192.168.1.254/24`.
 - **SW1 (Switch):** Layer 2 interconnect between `R1` and `PC1`.
 - **PC1 (Management Workstation):** `192.168.1.1/24` (using the MIB Browser).
+
+  ## Lab Objectives
+1. Configure read-only (`Cisco1`) and read/write (`Cisco2`) SNMP communities on `R1`.
+2. Query `R1` from `PC1` via the MIB Browser using SNMP `Get` to inspect:
+   - System uptime (`sysUpTime`).
+   - Configured hostname (`sysName`).
+   - Total interface count (`ifNumber`).
+   - Interface names/descriptions (`ifDescr`) and operational status (`ifOperStatus`).
+   - Additional system details (`sysDescr`, `sysContact`, `sysLocation`).
+3. Remotely update `R1`'s hostname from `PC1` using an SNMP `Set` request.
